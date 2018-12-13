@@ -35,4 +35,8 @@ Obtenga la ruta completa a la ubicación en su computadora del archivo .pem para
   * Para una AMI de Ubuntu, el nombre de usuario es ubuntu.
 De lo contrario, si ec2-user y root no funcionan, consulte con el proveedor de AMI.
 
+* **Habilitar el tráfico SSH entrante desde su dirección IP a su instancia**
+
+Asegúrese de que el grupo de seguridad asociado con su instancia permita el tráfico SSH entrante desde su dirección IP. El grupo de seguridad predeterminado para la VPC no permite el tráfico SSH entrante de forma predeterminada. El grupo de seguridad creado por el asistente de inicio habilita el tráfico SSH de forma predeterminada. Para obtener más información, consulte Autorización de tráfico entrante para sus instancias de Linux.
+
 https://www.minecraftforum.net/forums/support/server-support-and/1893038-putty-there-are-several-suitable-screens-on
