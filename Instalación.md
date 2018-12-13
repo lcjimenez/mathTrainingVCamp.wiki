@@ -27,19 +27,12 @@ Obtenga la ruta completa a la ubicación en su computadora del archivo .pem para
 * **Obtener el nombre de usuario predeterminado para la AMI que utilizó para iniciar su instancia**
 
   * Para Amazon Linux 2 o la AMI de Amazon Linux, el nombre de usuario es ec2-user.
-
-Para un AMI de Centos, el nombre de usuario es centos.
-
-Para una AMI de Debian, el nombre de usuario es admin o root.
-
-Para una AMI de Fedora, el nombre de usuario es ec2-user o fedora.
-
-Para una AMI de RHEL, el nombre de usuario es ec2-user o root.
-
-Para una AMI de SUSE, el nombre de usuario es ec2-user o root.
-
-Para una AMI de Ubuntu, el nombre de usuario es ubuntu.
-
+  * Para un AMI de Centos, el nombre de usuario es centos.
+  * Para una AMI de Debian, el nombre de usuario es admin o root.
+  * Para una AMI de Fedora, el nombre de usuario es ec2-user o fedora.
+  * Para una AMI de RHEL, el nombre de usuario es ec2-user o root.
+  * Para una AMI de SUSE, el nombre de usuario es ec2-user o root.
+  * Para una AMI de Ubuntu, el nombre de usuario es ubuntu.
 De lo contrario, si ec2-user y root no funcionan, consulte con el proveedor de AMI.
 
 https://www.minecraftforum.net/forums/support/server-support-and/1893038-putty-there-are-several-suitable-screens-on
