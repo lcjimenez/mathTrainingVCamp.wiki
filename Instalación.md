@@ -16,4 +16,9 @@ Puede obtener el ID de su instancia utilizando la consola de Amazon EC2 (de la c
 
 Puede obtener el DNS público para su instancia utilizando la consola de Amazon EC2. Compruebe la columna de DNS público (IPv4). Si esta columna está oculta, elija el icono Mostrar / Ocultar y seleccione DNS público (IPv4). Si lo prefiere, puede usar el comando describe-instance (AWS CLI) o Get-EC2Instance (AWS Tools para Windows PowerShell).
 
+
+* **Obtener la dirección IPv6 de la instancia (Sólo IPv6)**
+
+Si ha asignado una dirección IPv6 a su instancia, puede conectarse opcionalmente a la instancia utilizando su dirección IPv6 en lugar de una dirección IPv4 pública o un nombre de host DNS público IPv4. Su computadora local debe tener una dirección IPv6 y debe estar configurada para usar IPv6. Puede obtener la dirección IPv6 de su instancia utilizando la consola de Amazon EC2. Compruebe el campo IPv6 IPs. Si lo prefiere, puede usar el comando describe-instance (AWS CLI) o Get-EC2Instance (AWS Tools para Windows PowerShell). Para obtener más información sobre IPv6, consulte Direcciones IPv6.
+
 https://www.minecraftforum.net/forums/support/server-support-and/1893038-putty-there-are-several-suitable-screens-on
