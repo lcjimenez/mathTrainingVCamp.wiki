@@ -12,4 +12,8 @@ Descargue e instale PuTTY desde la [página de descargas de PuTTY](http://www.ch
 
 Puede obtener el ID de su instancia utilizando la consola de Amazon EC2 (de la columna ID de instancia). Si lo prefiere, puede usar el comando describe-instance (AWS CLI) o Get-EC2Instance (AWS Tools para Windows PowerShell).
 
+* **Obtener el nombre DNS público de la instancia**
+
+Puede obtener el DNS público para su instancia utilizando la consola de Amazon EC2. Compruebe la columna de DNS público (IPv4). Si esta columna está oculta, elija el icono Mostrar / Ocultar y seleccione DNS público (IPv4). Si lo prefiere, puede usar el comando describe-instance (AWS CLI) o Get-EC2Instance (AWS Tools para Windows PowerShell).
+
 https://www.minecraftforum.net/forums/support/server-support-and/1893038-putty-there-are-several-suitable-screens-on
