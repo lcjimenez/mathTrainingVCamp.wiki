@@ -26,7 +26,7 @@ Obtenga la ruta completa a la ubicación en su computadora del archivo .pem para
 
 * **Obtener el nombre de usuario predeterminado para la AMI que utilizó para iniciar su instancia**
 
-* * Para Amazon Linux 2 o la AMI de Amazon Linux, el nombre de usuario es ec2-user.
+ ** Para Amazon Linux 2 o la AMI de Amazon Linux, el nombre de usuario es ec2-user.
 
 Para un AMI de Centos, el nombre de usuario es centos.
 
