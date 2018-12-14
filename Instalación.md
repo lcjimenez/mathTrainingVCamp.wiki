@@ -14,13 +14,17 @@ Descargue e instale PuTTY desde la [página de descargas de PuTTY](http://www.ch
 
 Puede obtener el ID de su instancia utilizando la consola de [Amazon](https://aws.amazon.com/es/) EC2 (en la columna **Instance ID**). Si lo prefiere, puede usar el comando [describe-instance](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html) (AWS CLI) o [Get-EC2Instance](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EC2Instance.html) (AWS Tools para Windows PowerShell).
 
+[Ver video de ejemplo](https://youtu.be/Ucz9eJLRuHE)
+
 * **Obtener el nombre DNS público de la instancia**
 
-Puede obtener el DNS público para su instancia utilizando la consola de Amazon EC2. Compruebe la columna de DNS público (IPv4). Si esta columna está oculta, elija el icono Mostrar / Ocultar y seleccione DNS público (IPv4). Si lo prefiere, puede usar el comando describe-instance (AWS CLI) o Get-EC2Instance (AWS Tools para Windows PowerShell).
+Puede obtener el DNS público para su instancia utilizando la consola de Amazon EC2. Compruebe la columna **Public DNS (IPv4)**. Si esta columna está oculta, elija el icono **Show/Hide** y seleccione **Public DNS (IPv4)**. Si lo prefiere, puede usar el comando [describe-instance](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html) (AWS CLI) o [Get-EC2Instance](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EC2Instance.html) (AWS Tools para Windows PowerShell).
+
+[Ver video de ejemplo](https://youtu.be/QQDlV3sNm4E)
 
 * **Obtener la dirección IPv6 de la instancia (Sólo IPv6)**
 
-Si ha asignado una dirección IPv6 a su instancia, puede conectarse opcionalmente a la instancia utilizando su dirección IPv6 en lugar de una dirección IPv4 pública o un nombre de host DNS público IPv4. Su computadora local debe tener una dirección IPv6 y debe estar configurada para usar IPv6. Puede obtener la dirección IPv6 de su instancia utilizando la consola de Amazon EC2. Compruebe el campo IPv6 IPs. Si lo prefiere, puede usar el comando describe-instance (AWS CLI) o Get-EC2Instance (AWS Tools para Windows PowerShell). Para obtener más información sobre IPv6, consulte Direcciones IPv6.
+Si ha asignado una dirección IPv6 a su instancia, puede conectarse opcionalmente a la instancia utilizando su dirección IPv6 en lugar de una dirección IPv4 pública o un nombre de host DNS público IPv4. Su computadora local debe tener una dirección IPv6 y debe estar configurada para usar IPv6. Puede obtener la dirección IPv6 de su instancia utilizando la consola de Amazon EC2. Compruebe el campo IPv6 IPs. Si lo prefiere, puede usar el comando [describe-instance](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html) (AWS CLI) o [Get-EC2Instance](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EC2Instance.html) (AWS Tools para Windows PowerShell). Para obtener más información sobre IPv6, consulte [Direcciones IPv6](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/using-instance-addressing.html).
 
 *  **Localizar la clave privada**
 
