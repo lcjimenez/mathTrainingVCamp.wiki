@@ -44,4 +44,24 @@ Asegúrese de que el grupo de seguridad asociado con su instancia permita el tr�
 
 [Ver video de ejemplo](https://youtu.be/0296l3N6X9Y)
 
+
+## Convertir tu clave privada usando PuTTYgen
+
+PuTTY no admite de forma nativa el formato de clave privada (.pem) generado por Amazon EC2. PuTTY tiene una herramienta llamada PuTTYgen, que puede convertir claves al formato PuTTY requerido (.ppk). Debe convertir su clave privada a este formato (.ppk) antes de intentar conectarse a su instancia utilizando PuTTY.
+
+**Convertir la clave privada**
+
+1. Inicie PuTTYgen (por ejemplo, desde el menú **Inicio**, elija **Todos los programas > PuTTY > PuTTYgen**).
+2. En **Type of key to generate**, elija **RSA**.
+3. Elija **Load**. De forma predeterminada, PuTTYgen muestra solo archivos con la extensión .ppk. Para localizar su archivo .pem, seleccione la opción para mostrar archivos de todos los tipos.
+4. Seleccione su archivo .pem para el par de claves que especificó cuando lanzó su instancia, y luego elija **Open**. Seleccione **Ok** para descartar el cuadro de diálogo de confirmación.
+5. Elija **Save private key** para guardar la clave en el formato que PuTTY puede usar. PuTTYgen muestra una advertencia acerca de guardar la clave sin una frase de contraseña. Elija **Yes**. 
+
+**Nota:** Una frase de contraseña en una clave privada es una capa adicional de protección, por lo que incluso si se descubre su clave privada, no se puede usar sin la frase de contraseña. La desventaja de usar una frase de contraseña es que hace que la automatización sea más difícil porque se necesita la intervención humana para iniciar sesión en una instancia o copiar archivos en una instancia.
+
+6.  Especifique el mismo nombre para la clave que usó para el par de claves (por ejemplo, my-key-pair). PuTTY agrega automáticamente la extensión de archivo .ppk.
+
+
+Su clave privada ahora está en el formato correcto para su uso con PuTTY. Ahora puede conectarse a su instancia utilizando el cliente SSH de PuTTY.
+
 https://www.minecraftforum.net/forums/support/server-support-and/1893038-putty-there-are-several-suitable-screens-on
