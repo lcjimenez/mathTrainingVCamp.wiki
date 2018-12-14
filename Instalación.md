@@ -110,4 +110,6 @@ Use el siguiente procedimiento para conectarse a su instancia de Linux usando Pu
 
 Si recibe un error al intentar conectarse a su instancia, consulte [Solución de problemas de conexión a su instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html).
 
+[Ver video de ejemplo](https://youtu.be/Y4eDmwbVz3I)
+
 https://www.minecraftforum.net/forums/support/server-support-and/1893038-putty-there-are-several-suitable-screens-on
