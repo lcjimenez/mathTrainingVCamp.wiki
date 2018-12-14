@@ -61,7 +61,23 @@ PuTTY no admite de forma nativa el formato de clave privada (.pem) generado por 
 
 6.  Especifique el mismo nombre para la clave que usó para el par de claves (por ejemplo, my-key-pair). PuTTY agrega automáticamente la extensión de archivo .ppk.
 
-
 Su clave privada ahora está en el formato correcto para su uso con PuTTY. Ahora puede conectarse a su instancia utilizando el cliente SSH de PuTTY.
+
+[Ver video de ejemplo](https://youtu.be/OOfBMPf0wq4)
+
+
+## Comenzando una Sesión PuTTY
+
+Use el siguiente procedimiento para conectarse a su instancia de Linux usando PuTTY. Necesita el archivo .ppk que creó para su clave privada. Si recibe un error al intentar conectarse a su instancia, consulte [Solución de problemas con la conexión a la instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html).
+
+**Iniciar una sesión PuTTY**
+
+1. (Opcional) Puede verificar la huella digital de la clave RSA en su instancia mediante el comando get-console-output (AWS CLI) en su sistema local (no en la instancia). Esto es útil si ha iniciado su instancia desde una AMI pública de un tercero. Localice la sección HUELAS DE HUELLA DEL HOST DE SSH y anote la huella digital RSA (por ejemplo, 1f: 51: ae: 28: bf: 89: e9: d8: 1f: 25: 5d: 37: 2d: 7d: b8: ca: 9f : f5: f1: 6f) y compárelo con la huella digital de la instancia.
+
+2. Inicie PuTTY (en el menú **Inicio**, elija **Todos los programas > PuTTY > PuTTY**).
+
+3. En el panel **Category**, elija **Session** y complete los siguientes campos:
+  
+  a. En el cuadro **Host Name**, ingrese _user_name_@_public_dns_name_. Asegúrese de especificar el nombre de usuario apropiado para su AMI. Por ejemplo:
 
 https://www.minecraftforum.net/forums/support/server-support-and/1893038-putty-there-are-several-suitable-screens-on
