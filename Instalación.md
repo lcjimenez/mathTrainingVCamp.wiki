@@ -78,6 +78,24 @@ Use el siguiente procedimiento para conectarse a su instancia de Linux usando Pu
 
 3. En el panel **Category**, elija **Session** y complete los siguientes campos:
   
-  a. En el cuadro **Host Name**, ingrese _user_name_@_public_dns_name_. Asegúrese de especificar el nombre de usuario apropiado para su AMI. Por ejemplo:
+  a. En el cuadro **Host Name**, ingrese _user_name_@_public_dns_name_. Asegúrese de especificar el nombre de usuario apropiado para su AMI.
+
+  b. (Solo IPv6) Para conectarse usando la dirección IPv6 de su instancia, ingrese _user_name_@_ipv6_address_. Asegúrese de especificar el nombre de usuario apropiado para su AMI.
+
+  c. En **Connection type**, seleccione **SSH**.
+
+  d. Asegúrese de que **Port** es 22.
+
+4. (Opcional) Puede configurar PuTTY para enviar automáticamente datos de 'keepalive' a intervalos regulares para mantener la sesión activa. Esto es útil para evitar desconectarse de su instancia debido a la inactividad de la sesión. En el panel **Category**, elija **Connection** y luego ingrese el intervalo requerido en el campo **Seconds between keepalives**. Por ejemplo, si su sesión se desconecta después de 10 minutos de inactividad, ingrese 180 para configurar PuTTY para enviar datos de actividad cada 3 minutos.
+
+5. En el panel **Category**, expanda **Connection**, expanda **SSH** y luego elija **Auth**. Complete lo siguiente:
+
+  a. Seleccione **Browse**.
+
+  b. Seleccione el archivo .ppk que generó para su par de claves y luego elija **Open**.
+
+  c. (Opcional) Si planea comenzar esta sesión nuevamente más tarde, puede guardar la información de la sesión para su uso futuro. Elija **Session** en el árbol de **Category**, ingrese un nombre para la sesión en **Saved Sessions** y luego seleccione **Save**.
+
+  d. Seleccione **Open** para iniciar la sesión de PuTTY.
 
 https://www.minecraftforum.net/forums/support/server-support-and/1893038-putty-there-are-several-suitable-screens-on
