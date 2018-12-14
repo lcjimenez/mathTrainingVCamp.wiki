@@ -78,13 +78,13 @@ Use el siguiente procedimiento para conectarse a su instancia de Linux usando Pu
 
 3. En el panel **Category**, elija **Session** y complete los siguientes campos:
   
-  a. En el cuadro **Host Name**, ingrese _user_name_@_public_dns_name_. Asegúrese de especificar el nombre de usuario apropiado para su AMI.
+   a. En el cuadro **Host Name**, ingrese _user_name_@_public_dns_name_. Asegúrese de especificar el nombre de usuario apropiado para su AMI.
 
-  b. (Solo IPv6) Para conectarse usando la dirección IPv6 de su instancia, ingrese _user_name_@_ipv6_address_. Asegúrese de especificar el nombre de usuario apropiado para su AMI.
+   b. (Solo IPv6) Para conectarse usando la dirección IPv6 de su instancia, ingrese _user_name_@_ipv6_address_. Asegúrese de especificar el nombre de usuario apropiado para su AMI.
 
-  c. En **Connection type**, seleccione **SSH**.
+   c. En **Connection type**, seleccione **SSH**.
 
-  d. Asegúrese de que **Port** es 22.
+   d. Asegúrese de que **Port** es 22.
 
 4. (Opcional) Puede configurar PuTTY para enviar automáticamente datos de 'keepalive' a intervalos regulares para mantener la sesión activa. Esto es útil para evitar desconectarse de su instancia debido a la inactividad de la sesión. En el panel **Category**, elija **Connection** y luego ingrese el intervalo requerido en el campo **Seconds between keepalives**. Por ejemplo, si su sesión se desconecta después de 10 minutos de inactividad, ingrese 180 para configurar PuTTY para enviar datos de actividad cada 3 minutos.
 
