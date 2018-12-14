@@ -8,9 +8,11 @@ Antes de conectarse con la instancia de Linux utilizando PuTTY, se deben complet
 
 Descargue e instale PuTTY desde la [página de descargas de PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/). Si ya se ha instalado una versión anterior de PuTTY, es recomendable que descargue la última versión e instalar la suite completa.
 
+[Ver video de ejemplo](https://youtu.be/cjU5AefsI_g)
+
 * **Obtener el ID de la instancia**
 
-Puede obtener el ID de su instancia utilizando la consola de Amazon EC2 (de la columna ID de instancia). Si lo prefiere, puede usar el comando describe-instance (AWS CLI) o Get-EC2Instance (AWS Tools para Windows PowerShell).
+Puede obtener el ID de su instancia utilizando la consola de [Amazon](https://aws.amazon.com/es/) EC2 (en la columna **Instance ID**). Si lo prefiere, puede usar el comando [describe-instance](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html) (AWS CLI) o [Get-EC2Instance](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EC2Instance.html) (AWS Tools para Windows PowerShell).
 
 * **Obtener el nombre DNS público de la instancia**
 
