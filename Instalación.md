@@ -42,4 +42,6 @@ Para Amazon Linux 2 o la AMI de Amazon Linux, el nombre de usuario es ec2-user.
 
 Asegúrese de que el grupo de seguridad asociado con su instancia permita el tráfico SSH entrante desde su dirección IP. El grupo de seguridad predeterminado para la VPC no permite el tráfico SSH entrante de forma predeterminada. El grupo de seguridad creado por el asistente de inicio habilita el tráfico SSH de forma predeterminada. Para obtener más información, consulte [Autorización de tráfico entrante para sus instancias de Linux](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/authorizing-access-to-an-instance.html).
 
+[Ver video de ejemplo](https://youtu.be/0296l3N6X9Y)
+
 https://www.minecraftforum.net/forums/support/server-support-and/1893038-putty-there-are-several-suitable-screens-on
