@@ -98,4 +98,16 @@ Use el siguiente procedimiento para conectarse a su instancia de Linux usando Pu
 
    d. Seleccione **Open** para iniciar la sesión de PuTTY.
 
+6. Si es la primera vez que se conecta a esta instancia, PuTTY muestra un cuadro de diálogo de alerta de seguridad que le pregunta si confía en el host al que se está conectando.
+
+7. (Opcional) Verifique que la huella digital en el cuadro de diálogo de alerta de seguridad coincida con la huella digital que obtuvo anteriormente en el paso 1. Si estas huellas digitales no coinciden, es posible que alguien esté intentando un ataque "man-in-the-middle". Si coinciden, continúe con el siguiente paso.
+
+8. Elija **Yes**. Se abre una ventana y está conectado a su instancia.
+
+   **Nota**
+
+   Si especificó una frase de contraseña cuando convirtió su clave privada al formato de PuTTY, debe proporcionar esa frase de contraseña cuando inicie sesión en la instancia.
+
+Si recibe un error al intentar conectarse a su instancia, consulte [Solución de problemas de conexión a su instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html).
+
 https://www.minecraftforum.net/forums/support/server-support-and/1893038-putty-there-are-several-suitable-screens-on
