@@ -90,12 +90,12 @@ Use el siguiente procedimiento para conectarse a su instancia de Linux usando Pu
 
 5. En el panel **Category**, expanda **Connection**, expanda **SSH** y luego elija **Auth**. Complete lo siguiente:
 
-  a. Seleccione **Browse**.
+   a. Seleccione **Browse**.
 
-  b. Seleccione el archivo .ppk que generó para su par de claves y luego elija **Open**.
+   b. Seleccione el archivo .ppk que generó para su par de claves y luego elija **Open**.
 
-  c. (Opcional) Si planea comenzar esta sesión nuevamente más tarde, puede guardar la información de la sesión para su uso futuro. Elija **Session** en el árbol de **Category**, ingrese un nombre para la sesión en **Saved Sessions** y luego seleccione **Save**.
+   c. (Opcional) Si planea comenzar esta sesión nuevamente más tarde, puede guardar la información de la sesión para su uso futuro. Elija **Session** en el árbol de **Category**, ingrese un nombre para la sesión en **Saved Sessions** y luego seleccione **Save**.
 
-  d. Seleccione **Open** para iniciar la sesión de PuTTY.
+   d. Seleccione **Open** para iniciar la sesión de PuTTY.
 
 https://www.minecraftforum.net/forums/support/server-support-and/1893038-putty-there-are-several-suitable-screens-on
