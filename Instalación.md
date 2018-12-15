@@ -1,3 +1,14 @@
+# Instalación Git
+Descargue e instale Git desde la [página de descargas de Git](https://www.linode.com/docs/development/version-control/how-to-install-git-on-linux-mac-and-windows/). 
+
+
+Para instalar Git en Windows, deberá descargar el instalador del [sitio web de Git](http://git-scm.com/downloads):
+
+1. Descargue la versión más actualizada para su sistema operativo haciendo doble clic en el nombre del paquete.
+2. 
+
+[Ver video de ejemplo](https://youtu.be/cjU5AefsI_g)
+
 # Instalación PuTTY.
 Lo primero que debemos realizar para conectarnos con la instancia de linux de mathTrainingVCamp desde Windows es a través de PuTTY.
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html
