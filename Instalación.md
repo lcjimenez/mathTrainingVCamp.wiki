@@ -1,6 +1,3 @@
-
-***
-
 # Instalación Git
 Descargue e instale Git desde la página de descargas de Git.
 https://www.linode.com/docs/development/version-control/how-to-install-git-on-linux-mac-and-windows/. 
