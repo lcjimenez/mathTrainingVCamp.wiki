@@ -19,6 +19,7 @@ Para instalar Git en Windows, deberá descargar el instalador del [sitio web de 
 10. Una vez que abra Git, puede seleccionar **Create New**, **Clone Existing** o **Open Existing Repository**.
 11. Para crear un nuevo repositorio, ingrese un nombre de directorio o haga clic en **Browse** para navegar a un directorio.
 12. Al seleccionar un directorio para un nuevo repositorio, se crea un repositorio en blanco.
+
 [Ver video de ejemplo](https://youtu.be/rm9U7ZBinLI)
 
 # Instalación PuTTY.
