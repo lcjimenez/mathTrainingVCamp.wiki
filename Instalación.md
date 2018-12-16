@@ -51,7 +51,7 @@ Descargue el código fuente de Node.js o un instalador pre-construido para su pl
 
 https://www.mongodb.com/download-center/community
 
-Para instalar Node.js en Windows, deberá descargar el instalador de la versión 3.6.2 [sitio web de Node.js](https://www.mongodb.com/download-center/community):
+Para instalar MongoDB en Windows, deberá descargar el instalador de la versión 3.6.2 [sitio web de Node.js](https://www.mongodb.com/download-center/community):
 
 1. Descargue la versión más actualizada para su sistema operativo haciendo doble clic en el nombre del paquete.
 2. Seleccione **Ejecutar** para comenzar la instalación.
