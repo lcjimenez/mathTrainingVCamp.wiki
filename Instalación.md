@@ -12,6 +12,7 @@ Para instalar Git en Windows, deberá descargar el instalador del [sitio web de 
 5. Para aceptar los componentes predeterminados que se instalarán, haga clic en **Next**. De lo contrario, seleccione los componentes adicionales que se instalarán antes de hacer clic en el botón **Next**.
 6. Acepte la carpeta de menú de inicio predeterminada haciendo clic en **Next** o use **Browse** para seleccionar una nueva ubicación de carpeta:
 7. Seleccione la carpeta del menú de inicio.
+
    **Nota:** Se recomienda que se mantenga la configuración predeterminada para las conversiones de final de línea. Cambiar el valor predeterminado puede provocar problemas de formato cuando se ve en su Linode.
 8. El programa se comenzará a instalar.
 9. Haga clic en Finish para salir del instalador.
