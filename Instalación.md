@@ -22,8 +22,15 @@ Para instalar Git en Windows, deberá descargar el instalador del [sitio web de 
 
 [Ver video de ejemplo](https://youtu.be/rm9U7ZBinLI)
 
+# Instalación Node.js
+Descargue el código fuente de Node.js o un instalador pre-construido para su plataforma.
+
+https://nodejs.org/en/download/
+
+
 # Instalación PuTTY.
 Lo primero que debemos realizar para conectarnos con la instancia de linux de mathTrainingVCamp desde Windows es a través de PuTTY.
+
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html
 ## Prerrequisitos
 Antes de conectarse con la instancia de Linux utilizando PuTTY, se deben completar los siguientes prerrequisitos:
