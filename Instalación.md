@@ -3,7 +3,6 @@ Descargue e instale Git desde la página de descargas de Git.
 
 https://www.linode.com/docs/development/version-control/how-to-install-git-on-linux-mac-and-windows/. 
 
-
 Para instalar Git en Windows, deberá descargar el instalador del [sitio web de Git](http://git-scm.com/downloads):
 
 1. Descargue la versión más actualizada para su sistema operativo haciendo doble clic en el nombre del paquete.
@@ -26,8 +25,50 @@ Para instalar Git en Windows, deberá descargar el instalador del [sitio web de 
 # Instalación Node.js
 Descargue el código fuente de Node.js o un instalador pre-construido para su plataforma.
 
-https://nodejs.org/en/download/
+https://nodejs.org/es/download/
 
+Para instalar Node.js en Windows, deberá descargar el instalador de la versión 6.11.5 [sitio web de Node.js](https://nodejs.org/es/download/):
+
+1. Descargue la versión más actualizada para su sistema operativo haciendo doble clic en el nombre del paquete.
+2. Seleccione **Ejecutar** para comenzar la instalación.
+3. Haga clic en **Next** para los valores predeterminados y continuar.
+4. Si necesita cambiar la carpeta de instalación, haga clic en **Browse** y seleccione una nueva ubicación. Para aceptar la ubicación predeterminada, haga clic en **Next**.
+5. Para aceptar los componentes predeterminados que se instalarán, haga clic en **Next**. De lo contrario, seleccione los componentes adicionales que se instalarán antes de hacer clic en el botón **Next**.
+6. Acepte la carpeta de menú de inicio predeterminada haciendo clic en **Next** o use **Browse** para seleccionar una nueva ubicación de carpeta:
+7. Seleccione la carpeta del menú de inicio.
+
+   **Nota:** Se recomienda que se mantenga la configuración predeterminada para las conversiones de final de línea. Cambiar el valor predeterminado puede provocar problemas de formato cuando se ve en su Linode.
+8. El programa se comenzará a instalar.
+9. Haga clic en Finish para salir del instalador.
+10. Una vez que abra Git, puede seleccionar **Create New**, **Clone Existing** o **Open Existing Repository**.
+11. Para crear un nuevo repositorio, ingrese un nombre de directorio o haga clic en **Browse** para navegar a un directorio.
+12. Al seleccionar un directorio para un nuevo repositorio, se crea un repositorio en blanco.
+
+[Ver video de ejemplo](https://youtu.be/kwFrpMiGKZo)
+
+# Instalación MongoDB
+Descargue el código fuente de Node.js o un instalador pre-construido para su plataforma.
+
+https://www.mongodb.com/download-center/community
+
+Para instalar Node.js en Windows, deberá descargar el instalador de la versión 3.6.2 [sitio web de Node.js](https://www.mongodb.com/download-center/community):
+
+1. Descargue la versión más actualizada para su sistema operativo haciendo doble clic en el nombre del paquete.
+2. Seleccione **Ejecutar** para comenzar la instalación.
+3. Haga clic en **Next** para los valores predeterminados y continuar.
+4. Si necesita cambiar la carpeta de instalación, haga clic en **Browse** y seleccione una nueva ubicación. Para aceptar la ubicación predeterminada, haga clic en **Next**.
+5. Para aceptar los componentes predeterminados que se instalarán, haga clic en **Next**. De lo contrario, seleccione los componentes adicionales que se instalarán antes de hacer clic en el botón **Next**.
+6. Acepte la carpeta de menú de inicio predeterminada haciendo clic en **Next** o use **Browse** para seleccionar una nueva ubicación de carpeta:
+7. Seleccione la carpeta del menú de inicio.
+
+   **Nota:** Se recomienda que se mantenga la configuración predeterminada para las conversiones de final de línea. Cambiar el valor predeterminado puede provocar problemas de formato cuando se ve en su Linode.
+8. El programa se comenzará a instalar.
+9. Haga clic en Finish para salir del instalador.
+10. Una vez que abra Git, puede seleccionar **Create New**, **Clone Existing** o **Open Existing Repository**.
+11. Para crear un nuevo repositorio, ingrese un nombre de directorio o haga clic en **Browse** para navegar a un directorio.
+12. Al seleccionar un directorio para un nuevo repositorio, se crea un repositorio en blanco.
+
+[Ver video de ejemplo](https://youtu.be/kwFrpMiGKZo)
 
 # Instalación PuTTY.
 Lo primero que debemos realizar para conectarnos con la instancia de linux de mathTrainingVCamp desde Windows es a través de PuTTY.
