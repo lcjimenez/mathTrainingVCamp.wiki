@@ -76,13 +76,34 @@ Para instalar MongoDB en Windows, deberá descargar el instalador de la versión
 1. Configurar el entorno MongoDB
 
    MongoDB requiere un [directorio de datos](https://docs.mongodb.com/v3.2/reference/glossary/#term-dbpath) para almacenar todos los datos. La ruta del directorio de datos por defecto de MongoDB es `\data\db`. Puede crear esta carpeta usando los siguientes comandos de un símbolo del sistema:
-`md \data\db`
 
-Puede especificar una ruta alternativa para los archivos de datos usando la opción `--dbpath para mongod.exe`, por ejemplo:
-`"C:\Program Files\MongoDB\Server\3.6\bin\mongod.exe" --dbpath C:\data`
+   `md \data\db`
 
-También puede especificar el dbpath en un [archivo de configuración](https://docs.mongodb.com/v3.2/reference/configuration-options/).
+   Puede especificar una ruta alternativa para los archivos de datos usando la opción `--dbpath para mongod.exe`, por ejemplo:
 
+   `"C:\Program Files\MongoDB\Server\3.6\bin\mongod.exe" --dbpath C:\data`
+
+   También puede especificar el dbpath en un [archivo de configuración](https://docs.mongodb.com/v3.2/reference/configuration-options/).
+
+
+2. Iniciar MongoDB.
+
+   Para iniciar MongoDB, ejecute mongod.exe. Por ejemplo, desde el **Símbolo del sistema**:
+
+   `"C:\Program Files\MongoDB\Server\3.6\bin\mongod.exe"`
+
+   Esto inicia el proceso principal de la base de datos MongoDB. El mensaje `The waiting for connections` en la salida de la consola indica que el proceso mongod.exe se está ejecutando correctamente.
+
+   Según el nivel de seguridad de su sistema, Windows puede abrir un cuadro de diálogo de **alerta de seguridad** sobre el bloqueo de "algunas características" de `C:\Program Files\MongoDB\Server\3.6\bin\mongod.exe` para que no se comuniquen en las redes. Todos los usuarios deben seleccionar `Private Networks, such as my home or work network` y hacer clic en `Allow access`. Para obtener información adicional sobre seguridad y MongoDB, consulte la [Documentación de seguridad](https://docs.mongodb.com/v3.2/security/).
+
+3. Conéctate a MongoDB.
+
+   Para conectarse a MongoDB a través del shell `~bin.mongo.exe`, abra otro símbolo del sistema.
+
+   `"C:\Program Files\MongoDB\Server\3.6\mongo.exe`
+
+
+[Ver video de ejemplo](https://youtu.be/ntIfbM_uUA4)
 
 # Instalación PuTTY.
 Lo primero que debemos realizar para conectarnos con la instancia de linux de mathTrainingVCamp desde Windows es a través de PuTTY.
