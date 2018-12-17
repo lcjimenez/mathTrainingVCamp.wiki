@@ -60,11 +60,13 @@ Para instalar MongoDB en Windows, deberá descargar el instalador de la versión
 
 1. Determine qué compilación de MongoDB necesita.
 2. Descargar MongoDB para Windows.
+
    Descargue la versión de producción de MongoDB desde la [página de descargas de MongoDB](https://www.mongodb.com/download-center). Asegúrese de descargar la versión correcta de MongoDB para su sistema Windows. Las versiones de 64 bits de MongoDB no funcionan con Windows de 32 bits.
 
 ## Instalar MongoDB Community Edition
 
 1. Instalar MongoDB para Windows.
+
    En el Explorador de Windows, localice el archivo .msi de MongoDB descargado, que normalmente se encuentra en la carpeta de descargas predeterminada. Haga doble clic en el archivo .msi. Aparecerá un conjunto de pantallas para guiarlo a través del proceso de instalación.
 
 
