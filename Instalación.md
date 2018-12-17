@@ -75,8 +75,13 @@ Para instalar MongoDB en Windows, deberá descargar el instalador de la versión
 
 1. Configurar el entorno MongoDB
 
-   MongoDB requiere un [directorio de datos](https://docs.mongodb.com/v3.2/reference/glossary/#term-dbpath) para almacenar todos los datos. La ruta del directorio de datos por defecto de MongoDB es `\data\db`.
+   MongoDB requiere un [directorio de datos](https://docs.mongodb.com/v3.2/reference/glossary/#term-dbpath) para almacenar todos los datos. La ruta del directorio de datos por defecto de MongoDB es `\data\db`. Puede crear esta carpeta usando los siguientes comandos de un símbolo del sistema:
+`md \data\db`
 
+Puede especificar una ruta alternativa para los archivos de datos usando la opción `--dbpath para mongod.exe`, por ejemplo:
+`"C:\Program Files\MongoDB\Server\3.6\bin\mongod.exe" --dbpath C:\data`
+
+También puede especificar el dbpath en un [archivo de configuración](https://docs.mongodb.com/v3.2/reference/configuration-options/).
 
 
 # Instalación PuTTY.
