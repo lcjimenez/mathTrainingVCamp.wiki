@@ -71,9 +71,13 @@ Para instalar MongoDB en Windows, deberá descargar el instalador de la versión
 
 [Ver video de ejemplo](https://youtu.be/0__YsvW5yc0)
 
-## Configurar el entorno MongoDB
+## Ejecutar MongoDB Community Edition
 
-MongoDB requiere un [directorio de datos](https://docs.mongodb.com/v3.2/reference/glossary/#term-dbpath) para almacenar todos los datos. La ruta del directorio de datos por defecto de MongoDB es `\data\db`.
+1. Configurar el entorno MongoDB
+
+   MongoDB requiere un [directorio de datos](https://docs.mongodb.com/v3.2/reference/glossary/#term-dbpath) para almacenar todos los datos. La ruta del directorio de datos por defecto de MongoDB es `\data\db`.
+
+
 
 # Instalación PuTTY.
 Lo primero que debemos realizar para conectarnos con la instancia de linux de mathTrainingVCamp desde Windows es a través de PuTTY.
