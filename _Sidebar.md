@@ -3,3 +3,5 @@
   * [Instalación Node.js](https://github.com/lcjimenez/mathTrainingVCamp/wiki/Instalaci%C3%B3n#instalaci%C3%B3n-nodejs)
   * [Instalación MongoDB](https://github.com/lcjimenez/mathTrainingVCamp/wiki/Instalaci%C3%B3n#instalaci%C3%B3n-mongodb)
   * [Instalación PuTTY](https://github.com/lcjimenez/mathTrainingVCamp/wiki/Instalaci%C3%B3n#instalaci%C3%B3n-putty)
+* [Configuración](https://github.com/lcjimenez/mathTrainingVCamp/wiki/Configuraci%C3%B3n)
+  * [Clonar el proyecto desde Github](https://github.com/lcjimenez/mathTrainingVCamp/wiki/Configuraci%C3%B3n#clonar-el-proyecto-desde-github)
